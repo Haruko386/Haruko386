@@ -1,17 +1,6 @@
 {
   "bootstrap_complete": true,
   "days": {
-    "2026-11-01": {
-      "ChatInput": 183,
-      "Go": 3606,
-      "Markdown": 530,
-      "TypeScript": 116
-    },
-    "2026-11-02": {
-      "CSS": 7,
-      "ChatInput": 105,
-      "Go": 1789
-    },
     "2026-11-03": {
       "CSS": 18,
       "ChatInput": 105,
@@ -154,6 +143,11 @@
       "Markdown": 1,
       "Python": 4,
       "YAML": 38
+    },
+    "2026-12-02": {
+      "Go": 4100,
+      "Markdown": 308,
+      "TypeScript": 798
     }
   },
   "username": "Haruko386"
