@@ -1,15 +1,6 @@
 {
   "bootstrap_complete": true,
   "days": {
-    "2026-11-14": {
-      "C/C++": 762,
-      "CSS": 8,
-      "Go": 940,
-      "HTML": 12,
-      "JavaScript": 2,
-      "Plain text": 4
-    },
-    "2026-11-15": {},
     "2026-11-16": {
       "JSON": 65,
       "JavaScript": 233,
@@ -117,6 +108,14 @@
       "LaTeX": 325,
       "Markdown": 1,
       "Plain text": 2
+    },
+    "2026-12-15": {
+      "C#": 1679,
+      "C/C++": 1213,
+      "Go": 638,
+      "HTML": 4,
+      "Markdown": 5,
+      "Plain text": 5
     }
   },
   "username": "Haruko386"
