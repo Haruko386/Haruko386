@@ -1,12 +1,6 @@
 {
   "bootstrap_complete": true,
   "days": {
-    "2026-11-16": {
-      "JSON": 65,
-      "JavaScript": 233,
-      "Plain text": 2,
-      "Python": 128
-    },
     "2026-11-17": {
       "Markdown": 44,
       "Plain text": 1,
@@ -116,7 +110,8 @@
       "HTML": 4,
       "Markdown": 5,
       "Plain text": 5
-    }
+    },
+    "2026-12-16": {}
   },
   "username": "Haruko386"
 }
