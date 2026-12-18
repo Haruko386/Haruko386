@@ -1,12 +1,6 @@
 {
   "bootstrap_complete": true,
   "days": {
-    "2026-11-17": {
-      "Markdown": 44,
-      "Plain text": 1,
-      "Python": 13,
-      "YAML": 9
-    },
     "2026-11-18": {
       "C/C++": 635,
       "CSS": 5,
@@ -111,7 +105,11 @@
       "Markdown": 5,
       "Plain text": 5
     },
-    "2026-12-16": {}
+    "2026-12-16": {},
+    "2026-12-17": {
+      "Go": 190,
+      "LaTeX": 74
+    }
   },
   "username": "Haruko386"
 }
