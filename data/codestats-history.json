@@ -1,11 +1,6 @@
 {
   "bootstrap_complete": true,
   "days": {
-    "2026-11-30": {
-      "Markdown": 1,
-      "Python": 4,
-      "YAML": 38
-    },
     "2026-12-02": {
       "Go": 4100,
       "Markdown": 308,
@@ -92,6 +87,10 @@
       "HTML": 34,
       "LaTeX": 379,
       "Markdown": 32,
+      "Plain text": 2
+    },
+    "2026-12-30": {
+      "HTML": 28,
       "Plain text": 2
     }
   },
